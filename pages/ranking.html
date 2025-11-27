@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ranking - ECOVIDA</title>
+
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="ranking.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+ <header class="topo">
+    <div class="container linha-topo">
+      <a class="marca" href="#">
+        <span class="marca__texto">ECOVIDA</span>
+      </a>
+
+      <nav class="navegacao" aria-label="Principal">
+        <button class="navegacao__botao" aria-expanded="false" aria-controls="menu">☰</button>
+        <ul id="menu" class="navegacao__lista">
+          <li><a href="./projetos.html">Projetos</a></li>
+          <li><a href="./doacao.html">Doe Agora</a></li>
+          <li><a href="./guias.html">Guias & Temas</a></li>
+          <li><a href="./quiz/quiz.html">Quiz</a></li>
+          <li><a class="login" href="./login.html">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <section class="ranking-page">
+
+    <h2 class="titulo">
+      🏆 RANKING DOS DEFENSORES DO MEIO AMBIENTE
+    </h2>
+    <p class="sub">Confira o ranking do nosso quiz</p>
+
+    <!-- top 3 -->
+    <div class="top3">
+
+      <!-- 2° lugar -->
+      <div class="card segundo">
+        <span class="medal">🥈</span>
+        <span class="tempo">00:54</span>
+        <h3>Benones</h3>
+        <p class="pontos">980<br><span>Pontos</span></p>
+      </div>
+
+      <!-- 1° lugar -->
+      <div class="card primeiro">
+        <span class="medal">🥇</span>
+        <span class="tempo">00:42</span>
+        <h3>Marcio Marçal</h3>
+        <p class="pontos">1000<br><span>Pontos</span></p>
+      </div>
+
+      <!-- 3° lugar -->
+      <div class="card terceiro">
+        <span class="medal">🥉</span>
+        <span class="tempo">00:59</span>
+        <h3>Melquizedec</h3>
+        <p class="pontos">955<br><span>Pontos</span></p>
+      </div>
+    </div>
+
+    <!-- tabela -->
+    <table class="tabela">
+      <thead>
+        <tr>
+          <th>Posição</th>
+          <th>Nome de usuário </th>
+          <th>Pontuação</th>
+          <th>Tempoc</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>4º</td>
+          <td>Mayara Mendes</td>
+          <td>950 Pts</td>
+          <td>01:01</td>
+        </tr>
+        <tr>
+          <td>5º</td>
+          <td>Ana Cavelagna</td>
+          <td>930 Pts</td>
+          <td>01:08</td>
+        </tr>
+        <tr>
+          <td>6º</td>
+          <td>Julia Costa</td>
+          <td>900 Pts</td>
+          <td>01:37</td>
+        </tr>
+        <tr>
+          <td>7º</td>
+          <td>João Peron</td>
+          <td>890 Pts</td>
+          <td>01:09</td>
+        </tr>
+        <tr>
+          <td>8º</td>
+          <td>Você</td>
+          <td>880 Pts</td>
+          <td>02:14</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <a href="quiz/quiz.html">
+        <button class="btn">Tente novamente</button>
+    </a>
+  </section>
+
+</body>
+</html>
