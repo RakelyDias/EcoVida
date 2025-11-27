@@ -89,7 +89,7 @@ pergunta += 1
 
 function finalizar() {
 
-window.location.href = "../resultado/resultado.html"
+window.location.href = "../resultado/ranking.html"
 }
 
 function proximaPergunta() {
